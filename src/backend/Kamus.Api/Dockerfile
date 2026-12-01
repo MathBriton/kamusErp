@@ -1,5 +1,5 @@
 # Contexto de build: raiz do repositório (precisa de global.json e Directory.*.props)
-FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS build
 WORKDIR /src
 COPY global.json Directory.Build.props Directory.Packages.props .editorconfig ./
 COPY src/backend/Kamus.Api/Kamus.Api.csproj src/backend/Kamus.Api/
